@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@layer utilities {
+    .scrollbar-hide {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+    .scrollbar-hide::-webkit-scrollbar {
+        display: none;
+    }
+}
+
+/* Hide scrollbars globally for a sleek app feel */
+::-webkit-scrollbar {
+    width: 0px;
+    background: transparent;
+}
+* {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+

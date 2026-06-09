@@ -1,0 +1,6 @@
+{
+  "name": "Juno",
+  "description": "Telegram Mini App for matchmaking with real people by city and age.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
